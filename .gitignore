@@ -1,0 +1,23 @@
+# Node
+node_modules/
+.next/
+tsconfig.tsbuildinfo
+
+# Prisma generated client
+src/generated/
+
+# Env
+.env
+.env.local
+*.env.*.local
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Test / build artifacts
+coverage/
+dist/
+build/
